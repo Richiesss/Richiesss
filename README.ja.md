@@ -15,7 +15,6 @@
   <a href="mailto:m1m02530125@oit.ac.jp"><img src="https://img.shields.io/badge/Email-7F7FD5?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/%E5%87%8C-%E5%B3%B6%E9%87%8E-70042425b/"><img src="https://img.shields.io/badge/LinkedIn-86A8E7?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://orcid.org/0009-0003-8274-6550"><img src="https://img.shields.io/badge/ORCID-3FA7B8?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
-  <a href="https://github.com/Richiesss"><img src="https://img.shields.io/github/followers/Richiesss?style=flat-square&logo=github&label=Followers&color=7F7FD5" alt="GitHub followers" /></a>
   <a href="https://github.com/Richiesss"><img src="https://komarev.com/ghpvc/?username=Richiesss&style=flat-square&color=86A8E7&label=Profile+Views" alt="Profile Views" /></a>
 </p>
 

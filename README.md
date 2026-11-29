@@ -31,21 +31,38 @@
 
 ```python
 class Richiesss:
-    name        = "Ryo Shimano (島野 凌)"
-    role        = "M2 Student @ Osaka Institute of Technology"
-    department  = "Graduate School of Information Science"
-    lab         = "Distributed Information Processing Laboratory"
-    based_in    = "Osaka, Japan 🇯🇵"
-    pronouns    = "He/Him"
+    name = "Ryo Shimano (島野 凌)"
+    role = "M2 Student @ OIT, Osaka 🇯🇵"
+    school = "Grad. School of Info. Science"
+    lab = "Distributed Info. Processing Lab"
+    pronouns = "He/Him"
 
-    researching = ["Federated Learning", "Heterogeneous clients (CNN × ViT)",
-                   "Data-free knowledge distillation"]
-    learning    = ["Advanced FL algorithms", "Distributed computing", "Cloud-native tech"]
-    open_to     = ["AI research collaborations", "Open source", "Data science projects"]
+    researching = [
+        "Federated Learning",
+        "Heterogeneous clients (CNN × ViT)",
+        "Data-free knowledge distillation",
+    ]
+    learning = [
+        "Advanced FL algorithms",
+        "Distributed computing",
+        "Cloud-native tech",
+    ]
+    open_to = [
+        "AI research collaborations",
+        "Open source",
+        "Data science projects",
+    ]
 
-    loves       = ["⚽ SAMURAI BLUE", "☕ Café hopping", "🎧 Michael Jackson & Bruno Mars"]
+    loves = [
+        "⚽ SAMURAI BLUE",
+        "☕ Café hopping",
+        "🎧 Michael Jackson & Bruno Mars",
+    ]
     dev_partner = "Claude Code 🤖"
-    fav_quote   = "I'm gentle and convey true love. — EXILE ATSUSHI 💙"
+    fav_quote = (
+        "I'm gentle and convey true love."
+        " — EXILE ATSUSHI 💙"
+    )
 ```
 
 > *"Passionate about distributed systems and machine learning, currently exploring the frontiers of federated learning."*
@@ -54,53 +71,12 @@ class Richiesss:
 
 ## 🌈 Beyond Research
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### ⚽ Football
-Big supporter of the **Japan National Team — SAMURAI BLUE** 🇯🇵💙
-Match days are sacred!
-
-</td>
-<td width="50%" valign="top">
-
-#### ☕ Café Hopping
-On weekends you'll often find me at **Starbucks** or **Tully's**,
-coffee in one hand, paper drafts in the other.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 🎧 Music
-**Michael Jackson** · **Bruno Mars** · **BTS** · **EXILE ATSUSHI**
-
-</td>
-<td width="50%" valign="top">
-
-#### ✈️ Travel
-Visited **5 countries in one year** — always curious about global perspectives!
-🇺🇸 USA · 🇫🇷 France · 🇸🇬 Singapore · 🇹🇼 Taiwan · 🇨🇳 China
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 🤖 Dev Style
-I build *everything* together with **Claude Code** — from experiments to papers and posters. Using it to the fullest!
-
-</td>
-<td width="50%" valign="top">
-
-#### 🛰️ Side Activities
-Developing an autonomous rover for the **Tottori Rover Challenge 2027**, and serving as a **TA** for my lab juniors at the Social Open Innovation Challenge 2025 — their team won the 🏆 [Grand Prize](#awards)!
-
-</td>
-</tr>
-</table>
+- ⚽ **Football** — Big supporter of the **Japan National Team — SAMURAI BLUE** 🇯🇵💙 Match days are sacred!
+- ☕ **Café Hopping** — On weekends you'll often find me at **Starbucks** or **Tully's**, coffee in one hand, paper drafts in the other.
+- 🎧 **Music** — **Michael Jackson** · **Bruno Mars** · **BTS** · **EXILE ATSUSHI**
+- ✈️ **Travel** — Visited **5 countries in one year** — always curious about global perspectives! 🇺🇸 USA · 🇫🇷 France · 🇸🇬 Singapore · 🇹🇼 Taiwan · 🇨🇳 China
+- 🤖 **Dev Style** — I build *everything* together with **Claude Code** — from experiments to papers and posters. Using it to the fullest!
+- 🛰️ **Side Activities** — Developing an autonomous rover for the **Tottori Rover Challenge 2027**, and serving as a **TA** for my lab juniors at the Social Open Innovation Challenge 2025 — their team won the 🏆 [Grand Prize](#awards)!
 
 <p align="center">
   💬 <b><i>"I'm gentle and convey true love."</i></b><br />
@@ -111,16 +87,9 @@ Developing an autonomous rover for the **Tottori Rover Challenge 2027**, and ser
 
 ## 🔬 Research — Federated Learning
 
-<table>
-<tr>
-<td width="55%" valign="top">
-
 **Federated Learning (FL)** trains a shared model across many clients — hospitals, smartphones, edge devices — **without moving their raw data**. Each client trains locally and only sends model updates, which the server aggregates into a global model.
 
 My research focuses on **heterogeneous FL**: real-world clients differ not only in *how much they can compute*, but also in *which model architecture they run*.
-
-</td>
-<td width="45%" valign="top">
 
 **🎯 Research Interests**
 
@@ -129,10 +98,6 @@ My research focuses on **heterogeneous FL**: real-world clients differ not only 
 - 🧪 Data-free knowledge distillation
 - 📡 Communication efficiency
 - 🔀 Non-IID data *(next step)*
-
-</td>
-</tr>
-</table>
 
 <br />
 
@@ -166,10 +131,8 @@ My research focuses on **heterogeneous FL**: real-world clients differ not only 
 
 Real-world FL faces **two heterogeneity challenges at the same time**:
 
-| Challenge | Description | Existing method |
-|-----------|-------------|-----------------|
-| **Computational** | Resource-constrained clients cannot run full-size models | [HeteroFL](https://arxiv.org/abs/2010.01264) — width scaling |
-| **Architectural** | CNNs and ViTs have incompatible weight spaces and cannot be averaged | [FedGen](https://arxiv.org/abs/2105.10056) — data-free distillation |
+- **Computational** — Resource-constrained clients cannot run full-size models<br />↳ Existing method: [HeteroFL](https://arxiv.org/abs/2010.01264) — width scaling
+- **Architectural** — CNNs and ViTs have incompatible weight spaces and cannot be averaged<br />↳ Existing method: [FedGen](https://arxiv.org/abs/2105.10056) — data-free distillation
 
 They cannot simply be combined: HeteroFL's width scaling produces **variable-dimension** backbone outputs, while FedGen's generator only accepts a **fixed dimension**.
 
@@ -206,12 +169,14 @@ Each client minimizes cross-entropy plus generator-based distillation losses (we
 <summary><b>📈 Results</b></summary>
 <br />
 
-| Method | Clients | Comp. Het. | Arch. Het. | Server Acc. (%) | Comm. (MB/client/round) |
-|--------|---------|:----------:|:----------:|:---------------:|:-----------------------:|
-| HeteroFL | CNN only (5) | ✅ | — | 82.20 | ≈ 46 |
-| FedGen | All (10) | — | ✅ | 86.32 | ≈ 130 |
-| **AFAD (ours)** | **All (10)** | ✅ | ✅ | **82.93** | **≈ 67** |
+| Method | Handles | Acc. (%) | Comm. (MB) |
 
+|------|:---:|:---:|:---:|
+| HeteroFL<br /><sub>CNN only (5)</sub> | ⚙️ Comp. | 82.20 | ≈46 |
+| FedGen<br /><sub>All (10)</sub> | 🧩 Arch. | 86.32 | ≈130 |
+| **AFAD (ours)**<br /><sub>All (10)</sub> | **⚙️ Comp.**<br />**🧩 Arch.** | **82.93** | **≈67** |
+
+<sub>⚙️ computational heterogeneity · 🧩 architectural heterogeneity · Comm. = MB per client per round</sub>
 - 🥇 To our knowledge, the **first FL framework to handle both heterogeneities simultaneously without external data**
 - ⚖️ Accuracy comparable to HeteroFL under a harder setting, at **about half of FedGen's communication cost**
 - 🪶 The Bottleneck, Classifier, Generator, and prototypes together account for **< 1%** of communication
@@ -220,11 +185,12 @@ Each client minimizes cross-entropy plus generator-based distillation losses (we
 
 #### 🇯🇵 Domestic Conferences (IPSJ DICOMO Symposium)
 
-| Year | Title <sub>(in Japanese)</sub> | Authors | Venue |
-|:----:|-------|---------|-------|
-| 2026 | [**AFAD: 計算・モデル二重異種性に対応する適応的連合アーキテクチャ分散学習**](https://cir.nii.ac.jp/crid/1050028205599571456)<br /><sub>*AFAD: Adaptive federated architecture distribution for dual computational and model heterogeneity*</sub> | **島野 凌**, 須山 敬之 | DICOMO 2026, pp. 176–186 |
-| 2025 | [**非独立同分布データに対する医用画像セグメンテーションのための連合学習手法の検討**](https://cir.nii.ac.jp/crid/1050024556301233152)<br /><sub>*A study of federated learning for medical image segmentation on non-IID data*</sub> | **島野 凌**, 須山 敬之 | DICOMO 2025, pp. 1120–1130 |
-| 2024 | [**画像処理を用いた水中ごみの検出手法の検討**](https://cir.nii.ac.jp/crid/1050583394474351744)<br /><sub>*A study of underwater debris detection using image processing*</sub> | **島野 凌**, 西村 風冴, 須山 敬之 | DICOMO 2024, pp. 16–21 |
+1. [**AFAD: 計算・モデル二重異種性に対応する適応的連合アーキテクチャ分散学習**](https://cir.nii.ac.jp/crid/1050028205599571456)<br /><sub>*AFAD: Adaptive federated architecture distribution for dual computational and model heterogeneity*</sub><br />
+   **島野 凌**, 須山 敬之 · *DICOMO 2026, pp. 176–186* (2026)
+2. [**非独立同分布データに対する医用画像セグメンテーションのための連合学習手法の検討**](https://cir.nii.ac.jp/crid/1050024556301233152)<br /><sub>*A study of federated learning for medical image segmentation on non-IID data*</sub><br />
+   **島野 凌**, 須山 敬之 · *DICOMO 2025, pp. 1120–1130* (2025)
+3. [**画像処理を用いた水中ごみの検出手法の検討**](https://cir.nii.ac.jp/crid/1050583394474351744)<br /><sub>*A study of underwater debris detection using image processing*</sub><br />
+   **島野 凌**, 西村 風冴, 須山 敬之 · *DICOMO 2024, pp. 16–21* (2024)
 
 <details>
 <summary><b>🧪 Previous Work — FL for Medical Image Segmentation under Non-IID Data (DICOMO 2025)</b></summary>
@@ -246,12 +212,10 @@ Proposed a method to detect underwater debris in urban waters by combining multi
 <summary><b>📚 Key Papers I Build On</b></summary>
 <br />
 
-| Paper | Topic |
-|-------|-------|
-| [Communication-Efficient Learning of Deep Networks from Decentralized Data](https://arxiv.org/abs/1602.05629) (AISTATS 2017) | FedAvg — the foundation of FL |
-| [HeteroFL: Computation and Communication Efficient Federated Learning for Heterogeneous Clients](https://arxiv.org/abs/2010.01264) (ICLR 2021) | Width scaling for clients with different capacities |
-| [Data-Free Knowledge Distillation for Heterogeneous Federated Learning](https://arxiv.org/abs/2105.10056) (ICML 2021) | FedGen — generator-based distillation |
-| [Flower: A Friendly Federated Learning Research Framework](https://arxiv.org/abs/2007.14390) | FL framework used in my experiments |
+- [Communication-Efficient Learning of Deep Networks from Decentralized Data](https://arxiv.org/abs/1602.05629) (AISTATS 2017)<br /><sub>FedAvg — the foundation of FL</sub>
+- [HeteroFL: Computation and Communication Efficient Federated Learning for Heterogeneous Clients](https://arxiv.org/abs/2010.01264) (ICLR 2021)<br /><sub>Width scaling for clients with different capacities</sub>
+- [Data-Free Knowledge Distillation for Heterogeneous Federated Learning](https://arxiv.org/abs/2105.10056) (ICML 2021)<br /><sub>FedGen — generator-based distillation</sub>
+- [Flower: A Friendly Federated Learning Research Framework](https://arxiv.org/abs/2007.14390)<br /><sub>FL framework used in my experiments</sub>
 
 </details>
 

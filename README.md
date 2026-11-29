@@ -170,13 +170,13 @@ Each client minimizes cross-entropy plus generator-based distillation losses (we
 <br />
 
 | Method | Handles | Acc. (%) | Comm. (MB) |
-
 |------|:---:|:---:|:---:|
 | HeteroFL<br /><sub>CNN only (5)</sub> | ⚙️ Comp. | 82.20 | ≈46 |
 | FedGen<br /><sub>All (10)</sub> | 🧩 Arch. | 86.32 | ≈130 |
 | **AFAD (ours)**<br /><sub>All (10)</sub> | **⚙️ Comp.**<br />**🧩 Arch.** | **82.93** | **≈67** |
 
 <sub>⚙️ computational heterogeneity · 🧩 architectural heterogeneity · Comm. = MB per client per round</sub>
+
 - 🥇 To our knowledge, the **first FL framework to handle both heterogeneities simultaneously without external data**
 - ⚖️ Accuracy comparable to HeteroFL under a harder setting, at **about half of FedGen's communication cost**
 - 🪶 The Bottleneck, Classifier, Generator, and prototypes together account for **< 1%** of communication

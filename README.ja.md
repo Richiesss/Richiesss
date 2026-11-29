@@ -14,9 +14,9 @@
 <p align="center">
   <a href="mailto:m1m02530125@oit.ac.jp"><img src="https://img.shields.io/badge/Email-7F7FD5?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/%E5%87%8C-%E5%B3%B6%E9%87%8E-70042425b/"><img src="https://img.shields.io/badge/LinkedIn-86A8E7?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://orcid.org/0009-0003-8274-6550"><img src="https://img.shields.io/badge/ORCID-91EAE4?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
+  <a href="https://orcid.org/0009-0003-8274-6550"><img src="https://img.shields.io/badge/ORCID-3FA7B8?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
   <a href="https://github.com/Richiesss"><img src="https://img.shields.io/github/followers/Richiesss?style=flat-square&logo=github&label=Followers&color=7F7FD5" alt="GitHub followers" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Richiesss&style=flat-square&color=86A8E7&label=Profile+Views" alt="Profile Views" />
+  <a href="https://github.com/Richiesss"><img src="https://komarev.com/ghpvc/?username=Richiesss&style=flat-square&color=86A8E7&label=Profile+Views" alt="Profile Views" /></a>
 </p>
 
 > [!TIP]
@@ -151,8 +151,8 @@ class Richiesss:
 <sub>*Companion of the 2026 ACM International Joint Conference on Pervasive and Ubiquitous Computing* (**UbiComp Companion '26**) · 2026年10月11日〜15日 · 中国・上海</sub>
 
 <a href="https://github.com/Richiesss/UbiComp2026"><img src="https://img.shields.io/badge/Paper_%26_Poster-GitHub-7F7FD5?style=flat-square&logo=github" alt="Paper & Poster" /></a>
-<img src="https://img.shields.io/badge/DOI-10.1145%2F3798063.3837176-86A8E7?style=flat-square" alt="DOI" />
-<img src="https://img.shields.io/badge/ACM-UbiComp_Companion_'26-91EAE4?style=flat-square&logo=acm&logoColor=white" alt="ACM UbiComp" />
+<a href="https://doi.org/10.1145/3798063.3837176"><img src="https://img.shields.io/badge/DOI-10.1145%2F3798063.3837176-86A8E7?style=flat-square" alt="DOI" /></a>
+<a href="https://www.ubicomp.org/ubicomp-iswc-2026/"><img src="https://img.shields.io/badge/ACM-UbiComp_Companion_'26-3FA7B8?style=flat-square&logo=acm&logoColor=white" alt="ACM UbiComp" /></a>
 
 </td>
 </tr>
@@ -274,9 +274,9 @@ Non-IID 環境での大腸ポリープのセグメンテーション（[Kvasir-S
 *「3 Say」＝ 産声（声の発信）· 参政（市政への参加）· 賛成（合意形成）*
 
 <p>
-  <img src="https://img.shields.io/badge/🥇-最優秀賞-7F7FD5?style=flat-square" alt="最優秀賞" />
-  <img src="https://img.shields.io/badge/協賛企業賞-カプコン-86A8E7?style=flat-square" alt="カプコン賞" />
-  <img src="https://img.shields.io/badge/ステークホルダー賞-枚方市政策推進課-91EAE4?style=flat-square" alt="枚方市政策推進課賞" />
+  <a href="https://www.oit.ac.jp/news/topics/peiik90000000ujm.html"><img src="https://img.shields.io/badge/🥇-最優秀賞-7F7FD5?style=flat-square" alt="最優秀賞" /></a>
+  <a href="https://www.oit.ac.jp/news/topics/peiik90000000ujm.html"><img src="https://img.shields.io/badge/協賛企業賞-カプコン-86A8E7?style=flat-square" alt="カプコン賞" /></a>
+  <a href="https://www.oit.ac.jp/news/topics/peiik90000000ujm.html"><img src="https://img.shields.io/badge/ステークホルダー賞-枚方市政策推進課-3FA7B8?style=flat-square" alt="枚方市政策推進課賞" /></a>
 </p>
 
 📰 [大学ニュース](https://www.oit.ac.jp/news/topics/peiik90000000ujm.html)
@@ -290,17 +290,17 @@ Non-IID 環境での大腸ポリープのセグメンテーション（[Kvasir-S
 ## 🛠️ 技術スタック
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,pandas,numpy,js&theme=dark&perline=7" alt="Languages & ML" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,js&theme=dark&perline=5" alt="Languages & ML" />
   <br /><br />
   <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,git,github,vscode&theme=dark&perline=6" alt="DevOps & Tools" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Flower-連合学習-7F7FD5?style=flat-square" alt="Flower" />
-  <img src="https://img.shields.io/badge/Ray-並列シミュレーション-86A8E7?style=flat-square&logo=ray&logoColor=white" alt="Ray" />
-  <img src="https://img.shields.io/badge/MedMNIST-医用画像-91EAE4?style=flat-square" alt="MedMNIST" />
-  <img src="https://img.shields.io/badge/LaTeX-論文執筆-7F7FD5?style=flat-square&logo=latex&logoColor=white" alt="LaTeX" />
-  <img src="https://img.shields.io/badge/Claude_Code-開発の相棒-86A8E7?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
+  <a href="https://flower.ai"><img src="https://img.shields.io/badge/Flower-連合学習-7F7FD5?style=flat-square" alt="Flower" /></a>
+  <a href="https://www.ray.io"><img src="https://img.shields.io/badge/Ray-並列シミュレーション-86A8E7?style=flat-square&logo=ray&logoColor=white" alt="Ray" /></a>
+  <a href="https://medmnist.com"><img src="https://img.shields.io/badge/MedMNIST-医用画像-3FA7B8?style=flat-square" alt="MedMNIST" /></a>
+  <a href="https://www.latex-project.org"><img src="https://img.shields.io/badge/LaTeX-論文執筆-7F7FD5?style=flat-square&logo=latex&logoColor=white" alt="LaTeX" /></a>
+  <a href="https://claude.com/claude-code"><img src="https://img.shields.io/badge/Claude_Code-開発の相棒-86A8E7?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" /></a>
 </p>
 
 <br />
@@ -308,12 +308,21 @@ Non-IID 環境での大腸ポリープのセグメンテーション（[Kvasir-S
 ## 📊 GitHub の統計
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Richiesss&show_icons=true&hide_border=true&bg_color=00000000&title_color=86A8E7&icon_color=7F7FD5&text_color=9CA3AF&rank_icon=github" alt="GitHub Stats" height="170" />
-  <img src="https://streak-stats.demolab.com/?user=Richiesss&hide_border=true&background=00000000&ring=7F7FD5&fire=86A8E7&currStreakNum=86A8E7&currStreakLabel=86A8E7&sideNums=9CA3AF&sideLabels=9CA3AF&dates=9CA3AF&stroke=9CA3AF40" alt="GitHub Streak" height="170" />
+  <a href="https://github.com/Richiesss?tab=repositories"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Richiesss&show_icons=true&hide_border=true&bg_color=00000000&title_color=86A8E7&icon_color=86A8E7&text_color=C9D1D9&rank_icon=github" />
+    <img src="https://github-readme-stats.vercel.app/api?username=Richiesss&show_icons=true&hide_border=true&bg_color=00000000&title_color=5B5BD6&icon_color=7F7FD5&text_color=374151&rank_icon=github" alt="GitHub Stats" height="170" />
+  </picture></a>
+  <a href="https://github.com/Richiesss"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Richiesss&hide_border=true&background=00000000&ring=7F7FD5&fire=86A8E7&currStreakNum=86A8E7&currStreakLabel=86A8E7&sideNums=C9D1D9&sideLabels=C9D1D9&dates=C9D1D9&stroke=C9D1D940" />
+    <img src="https://streak-stats.demolab.com/?user=Richiesss&hide_border=true&background=00000000&ring=7F7FD5&fire=5B5BD6&currStreakNum=5B5BD6&currStreakLabel=5B5BD6&sideNums=374151&sideLabels=374151&dates=374151&stroke=37415140" alt="GitHub Streak" height="170" />
+  </picture></a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Richiesss&layout=compact&hide_border=true&bg_color=00000000&title_color=86A8E7&text_color=9CA3AF&langs_count=8" alt="Top Languages" height="150" />
+  <a href="https://github.com/Richiesss?tab=repositories"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Richiesss&layout=compact&hide_border=true&bg_color=00000000&title_color=86A8E7&text_color=C9D1D9&langs_count=8&card_width=420" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Richiesss&layout=compact&hide_border=true&bg_color=00000000&title_color=5B5BD6&text_color=374151&langs_count=8&card_width=420" alt="Top Languages" />
+  </picture></a>
 </p>
 
 <br />

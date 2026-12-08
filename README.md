@@ -58,10 +58,6 @@ class Richiesss:
         "🎧 Michael Jackson & Bruno Mars",
     ]
     dev_partner = "Claude Code 🤖"
-    fav_quote = (
-        "I'm gentle and convey true love."
-        " — EXILE ATSUSHI 💙"
-    )
 ```
 
 > *"Passionate about distributed systems and machine learning, currently exploring the frontiers of federated learning."*

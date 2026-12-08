@@ -59,10 +59,6 @@ class Richiesss:
         "🎧 ブルーノ・マーズ",
     ]
     開発パートナー = "Claude Code 🤖"
-    好きな言葉 = (
-        "I'm gentle and convey true love."
-        " — EXILE ATSUSHI 💙"
-    )
 ```
 
 > *分散システムと機械学習に強い関心を持ち、現在は連合学習の最前線に取り組んでいます。*

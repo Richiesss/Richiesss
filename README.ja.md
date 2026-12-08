@@ -116,8 +116,8 @@ class Richiesss:
 **Ryo Shimano**, Takayuki Suyama
 <sub>*Companion of the 2026 ACM International Joint Conference on Pervasive and Ubiquitous Computing* (**UbiComp Companion '26**) · 2026年10月11日〜15日 · 中国・上海</sub>
 
-<a href="https://github.com/Richiesss/UbiComp2026"><img src="https://img.shields.io/badge/Paper_%26_Poster-GitHub-7F7FD5?style=flat-square&logo=github" alt="Paper & Poster" /></a>
-<a href="https://doi.org/10.1145/3798063.3837176"><img src="https://img.shields.io/badge/DOI-10.1145%2F3798063.3837176-86A8E7?style=flat-square" alt="DOI" /></a>
+<!-- TODO: restore link once the DOI resolves: https://doi.org/10.1145/3798063.3837176 -->
+<img src="https://img.shields.io/badge/DOI-coming_soon-86A8E7?style=flat-square" alt="DOI (coming soon)" />
 <a href="https://www.ubicomp.org/ubicomp-iswc-2026/"><img src="https://img.shields.io/badge/ACM-UbiComp_Companion_'26-3FA7B8?style=flat-square&logo=acm&logoColor=white" alt="ACM UbiComp" /></a>
 
 </td>
@@ -274,19 +274,19 @@ Non-IID 環境での大腸ポリープのセグメンテーション（[Kvasir-S
 
 <p align="center">
   <a href="https://github.com/Richiesss?tab=repositories"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Richiesss&show_icons=true&hide_border=true&bg_color=00000000&title_color=86A8E7&icon_color=86A8E7&text_color=C9D1D9&rank_icon=github" />
-    <img src="https://github-readme-stats.vercel.app/api?username=Richiesss&show_icons=true&hide_border=true&bg_color=00000000&title_color=5B5BD6&icon_color=7F7FD5&text_color=374151&rank_icon=github" alt="GitHub Stats" height="170" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Richiesss/Richiesss/main/assets/stats/stats-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Richiesss/Richiesss/main/assets/stats/stats-light.svg" alt="GitHub Stats" height="170" />
   </picture></a>
   <a href="https://github.com/Richiesss"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Richiesss&hide_border=true&background=00000000&ring=7F7FD5&fire=86A8E7&currStreakNum=86A8E7&currStreakLabel=86A8E7&sideNums=C9D1D9&sideLabels=C9D1D9&dates=C9D1D9&stroke=C9D1D940" />
-    <img src="https://streak-stats.demolab.com/?user=Richiesss&hide_border=true&background=00000000&ring=7F7FD5&fire=5B5BD6&currStreakNum=5B5BD6&currStreakLabel=5B5BD6&sideNums=374151&sideLabels=374151&dates=374151&stroke=37415140" alt="GitHub Streak" height="170" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Richiesss/Richiesss/main/assets/stats/streak-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Richiesss/Richiesss/main/assets/stats/streak-light.svg" alt="GitHub Streak" height="170" />
   </picture></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Richiesss?tab=repositories"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Richiesss&layout=compact&hide_border=true&bg_color=00000000&title_color=86A8E7&text_color=C9D1D9&langs_count=8&card_width=420" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Richiesss&layout=compact&hide_border=true&bg_color=00000000&title_color=5B5BD6&text_color=374151&langs_count=8&card_width=420" alt="Top Languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Richiesss/Richiesss/main/assets/stats/langs-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Richiesss/Richiesss/main/assets/stats/langs-light.svg" alt="Top Languages" />
   </picture></a>
 </p>
 

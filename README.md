@@ -110,10 +110,9 @@ My research focuses on **heterogeneous FL**: real-world clients differ not only 
 
 **Ryo Shimano**, Takayuki Suyama
 
-<sub>*Companion of the 2026 ACM International Joint Conference on Pervasive and Ubiquitous Computing* (**UbiComp Companion '26**) · October 11–15, 2026 · Shanghai, China</sub>
+<sub>*Companion of the 2026 ACM International Joint Conference on Pervasive and Ubiquitous Computing* (**UbiComp Companion '26**), pp. 219–223 · October 11–15, 2026 · Shanghai, China</sub>
 
-<!-- TODO: restore link once the DOI resolves: https://doi.org/10.1145/3798063.3837176 -->
-<img src="https://img.shields.io/badge/DOI-coming_soon-86A8E7?style=flat-square" alt="DOI (coming soon)" />
+<a href="https://doi.org/10.1145/3798063.3837176"><img src="https://img.shields.io/badge/DOI-10.1145%2F3798063.3837176-86A8E7?style=flat-square" alt="DOI" /></a>
 <a href="https://www.ubicomp.org/ubicomp-iswc-2026/"><img src="https://img.shields.io/badge/ACM-UbiComp_Companion_'26-3FA7B8?style=flat-square&logo=acm&logoColor=white" alt="ACM UbiComp" /></a>
 
 </td>

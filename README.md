@@ -2,14 +2,14 @@
 <img src="https://raw.githubusercontent.com/Richiesss/Richiesss/main/assets/header.svg?v=5295785" width="100%" alt="Shimano Ryo / Richiesss — Federated Learning Researcher · Osaka, Japan" />
 
 <p align="center">
-  <b>🇺🇸 English</b> ｜ <a href="./README.ja.md">🇯🇵 日本語</a>
+  <b>English</b> ｜ <a href="./README.ja.md">日本語</a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Richiesss">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Inter&weight=600&size=22&duration=3500&pause=800&color=E4E4E7&center=true&vCenter=true&width=640&lines=Hi+there%2C+I'm+Richiesss+%F0%9F%91%8B;M2+Student+%40+Osaka+Institute+of+Technology;Federated+Learning+Researcher;UbiComp%2FISWC+2026+Author;Privacy-Preserving+Distributed+ML" />
-      <img src="https://readme-typing-svg.demolab.com/?font=Inter&weight=600&size=22&duration=3500&pause=800&color=27272A&center=true&vCenter=true&width=640&lines=Hi+there%2C+I'm+Richiesss+%F0%9F%91%8B;M2+Student+%40+Osaka+Institute+of+Technology;Federated+Learning+Researcher;UbiComp%2FISWC+2026+Author;Privacy-Preserving+Distributed+ML" alt="Typing SVG" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Inter&weight=600&size=22&duration=3500&pause=800&color=E4E4E7&center=true&vCenter=true&width=640&lines=Hi+there%2C+I'm+Richiesss;M2+Student+%40+Osaka+Institute+of+Technology;Federated+Learning+Researcher;UbiComp%2FISWC+2026+Author;Privacy-Preserving+Distributed+ML" />
+      <img src="https://readme-typing-svg.demolab.com/?font=Inter&weight=600&size=22&duration=3500&pause=800&color=27272A&center=true&vCenter=true&width=640&lines=Hi+there%2C+I'm+Richiesss;M2+Student+%40+Osaka+Institute+of+Technology;Federated+Learning+Researcher;UbiComp%2FISWC+2026+Author;Privacy-Preserving+Distributed+ML" alt="Typing SVG" />
     </picture>
   </a>
 </p>
@@ -22,19 +22,19 @@
 </p>
 
 > [!TIP]
-> **📢 News**
-> - **2026.10** — Presented **AFAD** at **UbiComp/ISWC 2026** in Shanghai, China 🇨🇳 ([OIT News](https://www-en.oit.ac.jp/news/datascience/id-0000026.html)) · [Details ↓](#publications)
+> **News**
+> - **2026.10** — Presented **AFAD** at **UbiComp/ISWC 2026** in Shanghai, China ([OIT News](https://www-en.oit.ac.jp/news/datascience/id-0000026.html)) · [Details ↓](#publications)
 > - **2026.06** — Presented AFAD (Japanese version) at **DICOMO 2026**
-> - **2026.01** — As a **TA**, supported my lab juniors' team, which won the 🏆 **Grand Prize** (+ 2 more awards) at **Social Open Innovation Challenge 2025** ([OIT News](https://www.oit.ac.jp/news/topics/peiik90000000ujm.html)) · [Details ↓](#awards)
+> - **2026.01** — As a **TA**, supported my lab juniors' team, which won the **Grand Prize** (+ 2 more awards) at **Social Open Innovation Challenge 2025** ([OIT News](https://www.oit.ac.jp/news/topics/peiik90000000ujm.html)) · [Details ↓](#awards)
 
 <br />
 
-## 🙋‍♂️ About Me
+## About Me
 
 ```python
 class Richiesss:
     name = "Shimano Ryo (島野 凌)"
-    role = "M2 Student @ OIT, Osaka 🇯🇵"
+    role = "M2 Student @ OIT, Osaka"
     school = "Grad. School of Info. Science"
     lab = "Distributed Info. Processing Lab"
     pronouns = "He/Him"
@@ -56,54 +56,54 @@ class Richiesss:
     ]
 
     loves = [
-        "⚽ SAMURAI BLUE",
-        "☕ Café hopping",
-        "🎧 Michael Jackson & Bruno Mars",
+        "SAMURAI BLUE",
+        "Café hopping",
+        "Michael Jackson & Bruno Mars",
     ]
-    dev_partner = "Claude Code 🤖"
+    dev_partner = "Claude Code"
 ```
 
 > *"Passionate about distributed systems and machine learning, currently exploring the frontiers of federated learning."*
 
 <br />
 
-## 🌈 Beyond Research
+## Beyond Research
 
-- ⚽ **Football** — Big supporter of the **Japan National Team — SAMURAI BLUE** 🇯🇵💙 Match days are sacred!
-- ☕ **Café Hopping** — On weekends you'll often find me at **Starbucks** or **Tully's**, coffee in one hand, paper drafts in the other.
-- 🎧 **Music** — **Michael Jackson** · **Bruno Mars** · **BTS** · **EXILE ATSUSHI**
-- ✈️ **Travel** — Visited **5 countries in one year** — always curious about global perspectives! 🇺🇸 USA · 🇫🇷 France · 🇸🇬 Singapore · 🇹🇼 Taiwan · 🇨🇳 China
-- 🤖 **Dev Style** — I build *everything* together with **Claude Code** — from experiments to papers and posters. Using it to the fullest!
-- 🛰️ **Side Activities** — Developing an autonomous rover for the **Tottori Rover Challenge 2027**, and serving as a **TA** for my lab juniors at the Social Open Innovation Challenge 2025 — their team won the 🏆 [Grand Prize](#awards)!
+- **Football** — Big supporter of the **Japan National Team — SAMURAI BLUE**. Match days are sacred!
+- **Café Hopping** — On weekends you'll often find me at **Starbucks** or **Tully's**, coffee in one hand, paper drafts in the other.
+- **Music** — **Michael Jackson** · **Bruno Mars** · **BTS** · **EXILE ATSUSHI**
+- **Travel** — Visited **5 countries in one year** — always curious about global perspectives: USA · France · Singapore · Taiwan · China
+- **Dev Style** — I build *everything* together with **Claude Code** — from experiments to papers and posters. Using it to the fullest!
+- **Side Activities** — Developing an autonomous rover for the **Tottori Rover Challenge 2027**, and serving as a **TA** for my lab juniors at the Social Open Innovation Challenge 2025 — their team won the [Grand Prize](#awards)!
 
 <p align="center">
-  💬 <b><i>"I'm gentle and convey true love."</i></b><br />
+  <b><i>"I'm gentle and convey true love."</i></b><br />
   <sub>— EXILE ATSUSHI · my favorite quote</sub>
 </p>
 
 <br />
 
-## 🔬 Research — Federated Learning
+## Research — Federated Learning
 
 **Federated Learning (FL)** trains a shared model across many clients — hospitals, smartphones, edge devices — **without moving their raw data**. Each client trains locally and only sends model updates, which the server aggregates into a global model.
 
 My research focuses on **heterogeneous FL**: real-world clients differ not only in *how much they can compute*, but also in *which model architecture they run*.
 
-**🎯 Research Interests**
+**Research Interests**
 
-- ⚙️ Computational heterogeneity
-- 🧩 Architectural heterogeneity (CNN / ViT)
-- 🧪 Data-free knowledge distillation
-- 📡 Communication efficiency
-- 🔀 Non-IID data *(next step)*
+- Computational heterogeneity
+- Architectural heterogeneity (CNN / ViT)
+- Data-free knowledge distillation
+- Communication efficiency
+- Non-IID data *(next step)*
 
 <br />
 
 <a id="publications"></a>
 
-## 📄 Publications
+## Publications
 
-#### 🌏 International Conference
+#### International Conference
 
 <table>
 <tr>
@@ -124,7 +124,7 @@ My research focuses on **heterogeneous FL**: real-world clients differ not only 
 </table>
 
 <details open>
-<summary><b>🧩 Problem</b></summary>
+<summary><b>Problem</b></summary>
 <br />
 
 Real-world FL faces **two heterogeneity challenges at the same time**:
@@ -137,20 +137,20 @@ They cannot simply be combined: HeteroFL's width scaling produces **variable-dim
 </details>
 
 <details open>
-<summary><b>💡 Key Idea — a shared 32-dim Bottleneck</b></summary>
+<summary><b>Key Idea — a shared 32-dim Bottleneck</b></summary>
 <br />
 
 AFAD inserts a **shared 32-dimensional Bottleneck layer** between every client's backbone and a common classifier. It projects any backbone output — regardless of width or architecture — into a fixed space, so **HeteroFL operates upstream** and **FedGen operates downstream**, fully decoupled and **without any external data**.
 
 ```mermaid
 flowchart LR
-    subgraph Client["📱 Client i"]
+    subgraph Client["Client i"]
         B["Backbone<br/>CNN (ResNet18) or ViT-Small<br/>width ∝ r ∈ {1.0, 0.5, 0.25}"]
         N["Bottleneck (32-dim)<br/>shared"]
         C["Classifier<br/>shared"]
         B --> N --> C
     end
-    subgraph Server["🖥️ Server"]
+    subgraph Server["Server"]
         A["Aggregation<br/>Backbone: HeteroFL count-based avg per architecture<br/>Bottleneck & Classifier: avg over all clients"]
         G["Generator G<br/>(z, y) → virtual 32-dim latent"]
     end
@@ -164,24 +164,24 @@ Each client minimizes cross-entropy plus generator-based distillation losses (we
 </details>
 
 <details open>
-<summary><b>📈 Results</b></summary>
+<summary><b>Results</b></summary>
 <br />
 
 | Method | Handles | Acc. (%) | Comm. (MB) |
 |------|:---:|:---:|:---:|
-| HeteroFL<br /><sub>CNN only (5)</sub> | ⚙️ Comp. | 82.20 | ≈46 |
-| FedGen<br /><sub>All (10)</sub> | 🧩 Arch. | 86.32 | ≈130 |
-| **AFAD (ours)**<br /><sub>All (10)</sub> | **⚙️ Comp.**<br />**🧩 Arch.** | **82.93** | **≈67** |
+| HeteroFL<br /><sub>CNN only (5)</sub> | Comp. | 82.20 | ≈46 |
+| FedGen<br /><sub>All (10)</sub> | Arch. | 86.32 | ≈130 |
+| **AFAD (ours)**<br /><sub>All (10)</sub> | **Comp.**<br />**Arch.** | **82.93** | **≈67** |
 
-<sub>⚙️ computational heterogeneity · 🧩 architectural heterogeneity · Comm. = MB per client per round</sub>
+<sub>Comp. = computational heterogeneity · Arch. = architectural heterogeneity · Comm. = MB per client per round</sub>
 
-- 🥇 To our knowledge, the **first FL framework to handle both heterogeneities simultaneously without external data**
-- ⚖️ Accuracy comparable to HeteroFL under a harder setting, at **about half of FedGen's communication cost**
-- 🪶 The Bottleneck, Classifier, Generator, and prototypes together account for **< 1%** of communication
+- To our knowledge, the **first FL framework to handle both heterogeneities simultaneously without external data**
+- Accuracy comparable to HeteroFL under a harder setting, at **about half of FedGen's communication cost**
+- The Bottleneck, Classifier, Generator, and prototypes together account for **< 1%** of communication
 
 </details>
 
-#### 🇯🇵 Domestic Conferences (IPSJ DICOMO Symposium)
+#### Domestic Conferences (IPSJ DICOMO Symposium)
 
 1. [**AFAD: 計算・モデル二重異種性に対応する適応的連合アーキテクチャ分散学習**](https://cir.nii.ac.jp/crid/1050028205599571456)<br /><sub>*AFAD: Adaptive federated architecture distribution for dual computational and model heterogeneity*</sub><br />
    **島野 凌**, 須山 敬之 · *DICOMO 2026, pp. 176–186* (2026)
@@ -191,7 +191,7 @@ Each client minimizes cross-entropy plus generator-based distillation losses (we
    **島野 凌**, 西村 風冴, 須山 敬之 · *DICOMO 2024, pp. 16–21* (2024)
 
 <details>
-<summary><b>🧪 Previous Work — FL for Medical Image Segmentation under Non-IID Data (DICOMO 2025)</b></summary>
+<summary><b>Previous Work — FL for Medical Image Segmentation under Non-IID Data (DICOMO 2025)</b></summary>
 <br />
 
 Applied and compared **FedProx** and **SOFA** (Similarity Oriented Federated Averaging) for polyp segmentation on [Kvasir-SEG](https://datasets.simula.no/kvasir-seg/) with **U-Net** under Non-IID data. SOFA measures the similarity of client model updates and excludes highly similar pairs from being selected together. **SOFA achieved higher IoU than FedProx**, while being sensitive to the learning rate and similarity threshold. Code: [**Federated_Learning**](https://github.com/Richiesss/Federated_Learning)
@@ -199,7 +199,7 @@ Applied and compared **FedProx** and **SOFA** (Similarity Oriented Federated Ave
 </details>
 
 <details>
-<summary><b>🌊 Earlier Work — Underwater Debris Detection with Image Processing (DICOMO 2024)</b></summary>
+<summary><b>Earlier Work — Underwater Debris Detection with Image Processing (DICOMO 2024)</b></summary>
 <br />
 
 Proposed a method to detect underwater debris in urban waters by combining multiple image-processing techniques, handling both large debris (e.g. plastic bags) and fine debris such as microplastics.
@@ -207,7 +207,7 @@ Proposed a method to detect underwater debris in urban waters by combining multi
 </details>
 
 <details>
-<summary><b>📚 Key Papers I Build On</b></summary>
+<summary><b>Key Papers I Build On</b></summary>
 <br />
 
 - [Communication-Efficient Learning of Deep Networks from Decentralized Data](https://arxiv.org/abs/1602.05629) (AISTATS 2017)<br /><sub>FedAvg — the foundation of FL</sub>
@@ -221,16 +221,16 @@ Proposed a method to detect underwater debris in urban waters by combining multi
 
 <a id="awards"></a>
 
-## 🏆 Awards & Mentoring
+## Awards & Mentoring
 
 <table>
 <tr>
 <td>
 
-### 🥇 Grand Prize — Social Open Innovation Challenge 2025 <sub>(as TA)</sub>
+### Grand Prize — Social Open Innovation Challenge 2025 <sub>(as TA)</sub>
 <sub>Co-hosted by Osaka Institute of Technology & Kita-Osaka Chamber of Commerce and Industry · January 2026</sub>
 
-> 🧑‍🏫 **My role: Teaching Assistant** — facilitated my lab juniors' team and provided technical support throughout the ideathon/hackathon.
+> **My role: Teaching Assistant** — facilitated my lab juniors' team and provided technical support throughout the ideathon/hackathon.
 
 **Team project:「3 Say」で市民の「声」を政策へつなぐ** — Connecting citizens' voices to policy with "3 Say"
 
@@ -238,12 +238,12 @@ A civic participation system using **Hirakata City's official LINE** and **gener
 *"3 Say" = 産声 (raising a voice) · 参政 (participating in government) · 賛成 (building consensus)*
 
 <p>
-  <a href="https://www.oit.ac.jp/news/topics/peiik90000000ujm.html"><img src="https://img.shields.io/badge/🥇-Grand_Prize-18181B?style=flat-square" alt="Grand Prize" /></a>
+  <a href="https://www.oit.ac.jp/news/topics/peiik90000000ujm.html"><img src="https://img.shields.io/badge/Award-Grand_Prize-18181B?style=flat-square" alt="Grand Prize" /></a>
   <a href="https://www.oit.ac.jp/news/topics/peiik90000000ujm.html"><img src="https://img.shields.io/badge/Sponsor_Award-CAPCOM-3F3F46?style=flat-square" alt="CAPCOM Award" /></a>
   <a href="https://www.oit.ac.jp/news/topics/peiik90000000ujm.html"><img src="https://img.shields.io/badge/Stakeholder_Award-Hirakata_City-52525B?style=flat-square" alt="Hirakata City Award" /></a>
 </p>
 
-📰 [OIT News](https://www.oit.ac.jp/news/topics/peiik90000000ujm.html)
+[OIT News](https://www.oit.ac.jp/news/topics/peiik90000000ujm.html)
 
 </td>
 </tr>
@@ -251,7 +251,7 @@ A civic participation system using **Hirakata City's official LINE** and **gener
 
 <br />
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <p align="center">
   <picture>
@@ -275,7 +275,7 @@ A civic participation system using **Hirakata City's official LINE** and **gener
 
 <br />
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <a href="https://github.com/Richiesss?tab=repositories"><picture>
@@ -297,7 +297,7 @@ A civic participation system using **Hirakata City's official LINE** and **gener
 
 <br />
 
-## 🤝 Let's Connect
+## Let's Connect
 
 <p align="center">
   I'm always happy to talk about <b>federated learning</b>, <b>distributed ML</b>, and research collaborations.<br />

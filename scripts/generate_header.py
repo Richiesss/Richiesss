@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate the animated profile header and footer (assets/header.svg, footer.svg).
 
-The name alternates between "Ryo Shimano" and "Richiesss" with a blur-in /
+The name alternates between "Shimano Ryo" and "Richiesss" with a blur-in /
 rise / tracking-in crossfade over a monochrome waving surface; the footer shares the same look.
 Pure SVG + SMIL (one shared clock) so it animates inside GitHub's <img> sandbox.
 
@@ -19,7 +19,7 @@ FOOTER_OUT = OUT.with_name("footer.svg")
 W, H = 900, 230
 PERIOD = 450          # wave period; waves scroll by exactly one period to loop seamlessly
 CYCLE = 8             # seconds for a full Ryo Shimano -> Richiesss -> Ryo Shimano loop
-NAMES = ("Ryo Shimano", "Richiesss")
+NAMES = ("Shimano Ryo", "Richiesss")
 SUBTITLE = "Federated Learning Researcher · Osaka, Japan"
 FONT = "'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif"
 

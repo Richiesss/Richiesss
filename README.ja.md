@@ -1,5 +1,5 @@
 <!-- ============================== HEADER ============================== -->
-<img src="https://raw.githubusercontent.com/Richiesss/Richiesss/main/assets/header.svg" width="100%" alt="Ryo Shimano / Richiesss — Federated Learning Researcher · Osaka, Japan" />
+<img src="https://raw.githubusercontent.com/Richiesss/Richiesss/main/assets/header.svg?v=b33e194" width="100%" alt="Ryo Shimano / Richiesss — Federated Learning Researcher · Osaka, Japan" />
 
 <p align="center">
   <a href="./README.md">🇺🇸 English</a> ｜ <b>🇯🇵 日本語</b>
@@ -254,9 +254,15 @@ Non-IID 環境での大腸ポリープのセグメンテーション（[Kvasir-S
 ## 🛠️ 技術スタック
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,js&theme=dark&perline=5" alt="Languages & ML" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Richiesss/Richiesss/main/assets/tech/ml-dark.svg?v=3b0856f" />
+    <img src="https://raw.githubusercontent.com/Richiesss/Richiesss/main/assets/tech/ml-light.svg?v=36c3f84" alt="Languages & ML" />
+  </picture>
   <br /><br />
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,git,github,vscode&theme=dark&perline=6" alt="DevOps & Tools" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Richiesss/Richiesss/main/assets/tech/tools-dark.svg?v=e169180" />
+    <img src="https://raw.githubusercontent.com/Richiesss/Richiesss/main/assets/tech/tools-light.svg?v=fdecf72" alt="DevOps & Tools" />
+  </picture>
 </p>
 
 <p align="center">
@@ -299,4 +305,4 @@ Non-IID 環境での大腸ポリープのセグメンテーション（[Kvasir-S
 </p>
 
 <!-- ============================== FOOTER ============================== -->
-<img src="https://raw.githubusercontent.com/Richiesss/Richiesss/main/assets/footer.svg" width="100%" alt="footer" />
+<img src="https://raw.githubusercontent.com/Richiesss/Richiesss/main/assets/footer.svg?v=f6a08c4" width="100%" alt="footer" />

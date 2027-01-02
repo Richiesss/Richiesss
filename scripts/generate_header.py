@@ -180,3 +180,5 @@ if __name__ == "__main__":
     OUT.write_text(build())
     FOOTER_OUT.write_text(build_footer())
     print(f"wrote {OUT} and {FOOTER_OUT}")
+    import subprocess, sys
+    subprocess.run([sys.executable, str(Path(__file__).with_name("update_asset_versions.py"))], check=True)

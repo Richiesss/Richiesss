@@ -1,5 +1,5 @@
 <!-- ============================== HEADER ============================== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F7FD5,50:86A8E7,100:91EAE4&height=220&section=header&text=Ryo%20Shimano&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Federated%20Learning%20Researcher%20%C2%B7%20Osaka%2C%20Japan&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="header" />
+<img src="https://raw.githubusercontent.com/Richiesss/Richiesss/main/assets/header.svg" width="100%" alt="Ryo Shimano / Richiesss — Federated Learning Researcher · Osaka, Japan" />
 
 <p align="center">
   <a href="./README.md">🇺🇸 English</a> ｜ <b>🇯🇵 日本語</b>

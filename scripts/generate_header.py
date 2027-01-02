@@ -60,6 +60,46 @@ def smil(attr: str, values: str, begin: float, transform: bool = False) -> str:
             f'repeatCount="indefinite"/>')
 
 
+# ------------------------------------------------------------------ hologram
+
+HOLO_DEFS = """<linearGradient id="foil" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="420" y2="0"
+        spreadMethod="reflect" gradientTransform="skewX(-28)">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.22" stop-color="#C7CAD3"/>
+      <stop offset="0.38" stop-color="#E3F6FF"/>
+      <stop offset="0.5" stop-color="#FFFFFF"/>
+      <stop offset="0.62" stop-color="#F4E6FF"/>
+      <stop offset="0.8" stop-color="#B4B7C2"/>
+      <stop offset="1" stop-color="#F2F2F5"/>
+      <animateTransform attributeName="gradientTransform" type="translate" additive="sum"
+        from="0 0" to="840 0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <pattern id="scan" width="6" height="4" patternUnits="userSpaceOnUse">
+      <rect width="6" height="1.2" fill="#000" fill-opacity="0.22"/>
+      <animateTransform attributeName="patternTransform" type="translate"
+        from="0 0" to="0 8" dur="1.6s" repeatCount="indefinite"/>
+    </pattern>"""
+
+
+def glitch(dur: float, jumps: str, key_times: str) -> str:
+    """Mostly still, with brief horizontal jolts (discrete steps)."""
+    return (f'<animateTransform attributeName="transform" type="translate" calcMode="discrete" '
+            f'values="{jumps}" keyTimes="{key_times}" dur="{dur}s" repeatCount="indefinite"/>')
+
+
+def holo_text(name: str, begin: float) -> str:
+    """Four stacked copies: cyan / magenta ghosts (chromatic split), foil body, scanlines."""
+    def copy(cls: str, dx: float = 0) -> str:
+        return (f'<text x="{W / 2 + dx}" y="104" text-anchor="middle" class="name {cls}" letter-spacing="14">'
+                f'{smil("letter-spacing", "14;1;1;1;1", begin)}{name}</text>')
+
+    flicker = ('<animate attributeName="opacity" calcMode="discrete" values="1;0.78;1;0.9;1;0.84;1" '
+               'keyTimes="0;0.31;0.33;0.58;0.6;0.86;0.87" dur="4.7s" repeatCount="indefinite"/>')
+    return (f'<g class="ghost">{glitch(5.3, "0 0;-6 0;2 0;0 0", "0;0.62;0.64;0.66")}{copy("cyan", -1.6)}</g>'
+            f'<g class="ghost">{glitch(7.1, "0 0;5 0;-2 0;0 0", "0;0.41;0.43;0.45")}{copy("magenta", 1.6)}</g>'
+            f'<g>{flicker}{copy("foil")}{copy("scanlines")}</g>')
+
+
 def build() -> str:
     half = CYCLE / 2
     words = []
@@ -71,31 +111,31 @@ def build() -> str:
             f'<g class="word w{i}" opacity="0" filter="url(#blur{i})">'
             f'{smil("opacity", "0;1;1;0;0", begin)}'
             f'<g>{smil("transform", "0 16;0 0;0 0;0 -10;0 -10", begin, transform=True)}'
-            f'<text x="{W / 2}" y="104" text-anchor="middle" class="name" letter-spacing="14">'
-            f'{smil("letter-spacing", "14;1;1;1;1", begin)}{name}</text></g></g>'
+            f'{holo_text(name, begin)}</g></g>'
         )
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{NAMES[0]} / {NAMES[1]} — {SUBTITLE}">
   <title>{NAMES[0]} / {NAMES[1]}</title>
   <defs>
     {shared_defs(H)}
-    <linearGradient id="ink" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#FFFFFF"/>
-      <stop offset="1" stop-color="#C9C9CF"/>
-    </linearGradient>
+    {HOLO_DEFS}
     <mask id="waves" maskUnits="userSpaceOnUse" x="0" y="0" width="{W}" height="{H}">{wave_layers("#fff")}</mask>
     <mask id="wavesFade" maskUnits="userSpaceOnUse" x="0" y="0" width="{W}" height="{H}">{wave_layers("url(#vignette)")}</mask>
   </defs>
   <style>
     text {{ font-family: {FONT}; }}
-    .name {{ font-size: 68px; font-weight: 700; fill: url(#ink); }}
+    .name {{ font-size: 68px; font-weight: 700; }}
+    .foil {{ fill: url(#foil); }}
+    .scanlines {{ fill: url(#scan); }}
+    .cyan {{ fill: #7FE9FF; fill-opacity: 0.38; }}
+    .magenta {{ fill: #FF8AE6; fill-opacity: 0.32; }}
     .sub {{ font-size: 13px; font-weight: 600; fill: #A1A1AA; letter-spacing: 4px; }}
     .rule {{ stroke: #52525B; stroke-width: 1; }}
     @media (prefers-reduced-motion: reduce) {{
       .w0 {{ opacity: 1 !important; filter: none !important; }}
       .w0 text {{ letter-spacing: 1px !important; }}
       .w1 {{ display: none; }}
-      .sheen {{ display: none; }}
+      .sheen, .ghost, .scanlines {{ display: none; }}
     }}
   </style>
   {surface(H)}

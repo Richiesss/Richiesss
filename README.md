@@ -1,5 +1,5 @@
 <!-- ============================== HEADER ============================== -->
-<img src="https://raw.githubusercontent.com/Richiesss/Richiesss/main/assets/header.svg?v=b33e194" width="100%" alt="Ryo Shimano / Richiesss — Federated Learning Researcher · Osaka, Japan" />
+<img src="https://raw.githubusercontent.com/Richiesss/Richiesss/main/assets/header.svg?v=bd16fe2" width="100%" alt="Ryo Shimano / Richiesss — Federated Learning Researcher · Osaka, Japan" />
 
 <p align="center">
   <b>🇺🇸 English</b> ｜ <a href="./README.ja.md">🇯🇵 日本語</a>

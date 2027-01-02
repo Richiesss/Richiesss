@@ -7,15 +7,18 @@
 
 <p align="center">
   <a href="https://github.com/Richiesss">
-    <img src="https://readme-typing-svg.demolab.com/?font=Inter&weight=600&size=22&duration=3500&pause=800&color=86A8E7&center=true&vCenter=true&width=640&lines=Hi+there%2C+I'm+Richiesss+%F0%9F%91%8B;M2+Student+%40+Osaka+Institute+of+Technology;Federated+Learning+Researcher;UbiComp%2FISWC+2026+Author;Privacy-Preserving+Distributed+ML" alt="Typing SVG" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Inter&weight=600&size=22&duration=3500&pause=800&color=E4E4E7&center=true&vCenter=true&width=640&lines=Hi+there%2C+I'm+Richiesss+%F0%9F%91%8B;M2+Student+%40+Osaka+Institute+of+Technology;Federated+Learning+Researcher;UbiComp%2FISWC+2026+Author;Privacy-Preserving+Distributed+ML" />
+      <img src="https://readme-typing-svg.demolab.com/?font=Inter&weight=600&size=22&duration=3500&pause=800&color=27272A&center=true&vCenter=true&width=640&lines=Hi+there%2C+I'm+Richiesss+%F0%9F%91%8B;M2+Student+%40+Osaka+Institute+of+Technology;Federated+Learning+Researcher;UbiComp%2FISWC+2026+Author;Privacy-Preserving+Distributed+ML" alt="Typing SVG" />
+    </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="mailto:m1m02530125@oit.ac.jp"><img src="https://img.shields.io/badge/Email-7F7FD5?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/%E5%87%8C-%E5%B3%B6%E9%87%8E-70042425b/"><img src="https://img.shields.io/badge/LinkedIn-86A8E7?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://orcid.org/0009-0003-8274-6550"><img src="https://img.shields.io/badge/ORCID-3FA7B8?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
-  <a href="https://github.com/Richiesss"><img src="https://komarev.com/ghpvc/?username=Richiesss&style=flat-square&color=86A8E7&label=Profile+Views" alt="Profile Views" /></a>
+  <a href="mailto:m1m02530125@oit.ac.jp"><img src="https://img.shields.io/badge/Email-18181B?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/%E5%87%8C-%E5%B3%B6%E9%87%8E-70042425b/"><img src="https://img.shields.io/badge/LinkedIn-3F3F46?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://orcid.org/0009-0003-8274-6550"><img src="https://img.shields.io/badge/ORCID-52525B?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
+  <a href="https://github.com/Richiesss"><img src="https://komarev.com/ghpvc/?username=Richiesss&style=flat-square&color=3F3F46&label=Profile+Views" alt="Profile Views" /></a>
 </p>
 
 > [!TIP]
@@ -112,9 +115,9 @@ My research focuses on **heterogeneous FL**: real-world clients differ not only 
 
 <sub>*Companion of the 2026 ACM International Joint Conference on Pervasive and Ubiquitous Computing* (**UbiComp Companion '26**), pp. 219–223 · October 11–15, 2026 · Shanghai, China</sub>
 
-<a href="https://doi.org/10.1145/3798063.3837176"><img src="https://img.shields.io/badge/DOI-10.1145%2F3798063.3837176-86A8E7?style=flat-square" alt="DOI" /></a>
-<a href="https://www-en.oit.ac.jp/news/datascience/id-0000026.html"><img src="https://img.shields.io/badge/OIT_News-Conference_Report-7F7FD5?style=flat-square" alt="OIT News" /></a>
-<a href="https://www.ubicomp.org/ubicomp-iswc-2026/"><img src="https://img.shields.io/badge/ACM-UbiComp_Companion_'26-3FA7B8?style=flat-square&logo=acm&logoColor=white" alt="ACM UbiComp" /></a>
+<a href="https://doi.org/10.1145/3798063.3837176"><img src="https://img.shields.io/badge/DOI-10.1145%2F3798063.3837176-3F3F46?style=flat-square" alt="DOI" /></a>
+<a href="https://www-en.oit.ac.jp/news/datascience/id-0000026.html"><img src="https://img.shields.io/badge/OIT_News-Conference_Report-18181B?style=flat-square" alt="OIT News" /></a>
+<a href="https://www.ubicomp.org/ubicomp-iswc-2026/"><img src="https://img.shields.io/badge/ACM-UbiComp_Companion_'26-52525B?style=flat-square&logo=acm&logoColor=white" alt="ACM UbiComp" /></a>
 
 </td>
 </tr>
@@ -235,9 +238,9 @@ A civic participation system using **Hirakata City's official LINE** and **gener
 *"3 Say" = 産声 (raising a voice) · 参政 (participating in government) · 賛成 (building consensus)*
 
 <p>
-  <a href="https://www.oit.ac.jp/news/topics/peiik90000000ujm.html"><img src="https://img.shields.io/badge/🥇-Grand_Prize-7F7FD5?style=flat-square" alt="Grand Prize" /></a>
-  <a href="https://www.oit.ac.jp/news/topics/peiik90000000ujm.html"><img src="https://img.shields.io/badge/Sponsor_Award-CAPCOM-86A8E7?style=flat-square" alt="CAPCOM Award" /></a>
-  <a href="https://www.oit.ac.jp/news/topics/peiik90000000ujm.html"><img src="https://img.shields.io/badge/Stakeholder_Award-Hirakata_City-3FA7B8?style=flat-square" alt="Hirakata City Award" /></a>
+  <a href="https://www.oit.ac.jp/news/topics/peiik90000000ujm.html"><img src="https://img.shields.io/badge/🥇-Grand_Prize-18181B?style=flat-square" alt="Grand Prize" /></a>
+  <a href="https://www.oit.ac.jp/news/topics/peiik90000000ujm.html"><img src="https://img.shields.io/badge/Sponsor_Award-CAPCOM-3F3F46?style=flat-square" alt="CAPCOM Award" /></a>
+  <a href="https://www.oit.ac.jp/news/topics/peiik90000000ujm.html"><img src="https://img.shields.io/badge/Stakeholder_Award-Hirakata_City-52525B?style=flat-square" alt="Hirakata City Award" /></a>
 </p>
 
 📰 [OIT News](https://www.oit.ac.jp/news/topics/peiik90000000ujm.html)
@@ -257,11 +260,11 @@ A civic participation system using **Hirakata City's official LINE** and **gener
 </p>
 
 <p align="center">
-  <a href="https://flower.ai"><img src="https://img.shields.io/badge/Flower-Federated_Learning-7F7FD5?style=flat-square" alt="Flower" /></a>
-  <a href="https://www.ray.io"><img src="https://img.shields.io/badge/Ray-Parallel_Simulation-86A8E7?style=flat-square&logo=ray&logoColor=white" alt="Ray" /></a>
-  <a href="https://medmnist.com"><img src="https://img.shields.io/badge/MedMNIST-Medical_Imaging-3FA7B8?style=flat-square" alt="MedMNIST" /></a>
-  <a href="https://www.latex-project.org"><img src="https://img.shields.io/badge/LaTeX-Paper_Writing-7F7FD5?style=flat-square&logo=latex&logoColor=white" alt="LaTeX" /></a>
-  <a href="https://claude.com/claude-code"><img src="https://img.shields.io/badge/Claude_Code-Daily_Dev_Partner-86A8E7?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" /></a>
+  <a href="https://flower.ai"><img src="https://img.shields.io/badge/Flower-Federated_Learning-18181B?style=flat-square" alt="Flower" /></a>
+  <a href="https://www.ray.io"><img src="https://img.shields.io/badge/Ray-Parallel_Simulation-3F3F46?style=flat-square&logo=ray&logoColor=white" alt="Ray" /></a>
+  <a href="https://medmnist.com"><img src="https://img.shields.io/badge/MedMNIST-Medical_Imaging-52525B?style=flat-square" alt="MedMNIST" /></a>
+  <a href="https://www.latex-project.org"><img src="https://img.shields.io/badge/LaTeX-Paper_Writing-18181B?style=flat-square&logo=latex&logoColor=white" alt="LaTeX" /></a>
+  <a href="https://claude.com/claude-code"><img src="https://img.shields.io/badge/Claude_Code-Daily_Dev_Partner-3F3F46?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" /></a>
 </p>
 
 <br />

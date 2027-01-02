@@ -26,11 +26,15 @@ OUT_DIR = Path(__file__).resolve().parent.parent / "assets" / "stats"
 TZ = ZoneInfo("Asia/Tokyo")
 FONT = "'Segoe UI', Ubuntu, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif"
 
-THEMES = {
-    "light": {"title": "#5B5BD6", "icon": "#7F7FD5", "text": "#374151",
-              "muted": "#6B7280", "ring": "#7F7FD5", "line": "#37415140"},
-    "dark": {"title": "#86A8E7", "icon": "#86A8E7", "text": "#C9D1D9",
-             "muted": "#8B949E", "ring": "#7F7FD5", "line": "#C9D1D940"},
+THEMES = {  # monochrome, matching the header/footer
+    "light": {"title": "#18181B", "icon": "#3F3F46", "text": "#27272A",
+              "muted": "#71717A", "ring": "#18181B", "line": "#18181B33",
+              "ramp": ["#18181B", "#3F3F46", "#52525B", "#71717A",
+                       "#A1A1AA", "#C4C4CA", "#D4D4D8", "#E4E4E7"]},
+    "dark": {"title": "#FAFAFA", "icon": "#D4D4D8", "text": "#E4E4E7",
+             "muted": "#A1A1AA", "ring": "#E4E4E7", "line": "#E4E4E740",
+             "ramp": ["#FAFAFA", "#D4D4D8", "#A1A1AA", "#8B8B94",
+                      "#71717A", "#5B5B63", "#46464D", "#3A3A40"]},
 }
 
 # --------------------------------------------------------------------------- data
@@ -289,10 +293,11 @@ def render_langs(langs: dict, t: dict, count: int = 8) -> str:
            '<text x="25" y="35" class="title">Most Used Languages</text>',
            f'<clipPath id="bar"><rect x="25" y="55" width="{bar_w}" height="8" rx="4"/></clipPath>',
            '<g clip-path="url(#bar)">']
+    gap = 3  # separate adjacent grey segments
     x = 25.0
-    for _, v in items:
+    for i, (_, v) in enumerate(items):
         w = bar_w * v["size"] / total
-        out.append(f'<rect x="{x:.2f}" y="55" width="{w + 0.5:.2f}" height="8" fill="{v["color"]}"/>')
+        out.append(f'<rect x="{x:.2f}" y="55" width="{max(w - gap, 1.5):.2f}" height="8" rx="1.5" fill="{t["ramp"][i]}"/>')
         x += w
     out.append("</g>")
     for i, (name, v) in enumerate(items):
@@ -300,7 +305,7 @@ def render_langs(langs: dict, t: dict, count: int = 8) -> str:
         lx, ly = 25 + col * 215, 90 + row * 25
         pct = 100 * v["size"] / total
         out.append('<g>'
-                   f'<circle cx="{lx + 5}" cy="{ly - 5}" r="5" fill="{v["color"]}"/>'
+                   f'<circle cx="{lx + 5}" cy="{ly - 5}" r="5" fill="{t["ramp"][i]}"/>'
                    f'<text x="{lx + 17}" y="{ly}" class="label">{escape(name)}</text>'
                    f'<text x="{lx + 195}" y="{ly}" text-anchor="end" class="muted">{pct:.1f}%</text></g>')
     out.append("</svg>")

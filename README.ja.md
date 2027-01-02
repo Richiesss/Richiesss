@@ -113,6 +113,7 @@ class Richiesss:
 <sub>*Companion of the 2026 ACM International Joint Conference on Pervasive and Ubiquitous Computing* (**UbiComp Companion '26**), pp. 219–223 · 2026年10月11日〜15日 · 中国・上海</sub>
 
 <a href="https://doi.org/10.1145/3798063.3837176"><img src="https://img.shields.io/badge/DOI-10.1145%2F3798063.3837176-86A8E7?style=flat-square" alt="DOI" /></a>
+<a href="https://www.oit.ac.jp/news/datascience/id-0000026.html"><img src="https://img.shields.io/badge/%E5%A4%A7%E5%AD%A6%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9-%E5%AD%A6%E4%BC%9A%E7%99%BA%E8%A1%A8%E3%81%AE%E6%A7%98%E5%AD%90-7F7FD5?style=flat-square" alt="OIT News" /></a>
 <a href="https://www.ubicomp.org/ubicomp-iswc-2026/"><img src="https://img.shields.io/badge/ACM-UbiComp_Companion_'26-3FA7B8?style=flat-square&logo=acm&logoColor=white" alt="ACM UbiComp" /></a>
 
 </td>

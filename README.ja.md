@@ -33,7 +33,7 @@
 
 ```python
 class Richiesss:
-    名前 = "島野 凌 (Ryo Shimano)"
+    名前 = "島野 凌 (Shimano Ryo)"
     所属 = "大阪工業大学 大学院 M2"
     研究科 = "情報科学研究科"
     研究室 = "分散情報処理研究室"

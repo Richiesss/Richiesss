@@ -33,7 +33,7 @@
 
 ```python
 class Richiesss:
-    name = "Ryo Shimano (島野 凌)"
+    name = "Shimano Ryo (島野 凌)"
     role = "M2 Student @ OIT, Osaka 🇯🇵"
     school = "Grad. School of Info. Science"
     lab = "Distributed Info. Processing Lab"

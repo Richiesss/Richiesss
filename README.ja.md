@@ -15,6 +15,7 @@
 </p>
 
 <p align="center">
+  <a href="https://richiesss.vercel.app"><img src="https://img.shields.io/badge/Portfolio-09090B?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:m1m02530125@oit.ac.jp"><img src="https://img.shields.io/badge/Email-18181B?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/%E5%87%8C-%E5%B3%B6%E9%87%8E-70042425b/"><img src="https://img.shields.io/badge/LinkedIn-3F3F46?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://orcid.org/0009-0003-8274-6550"><img src="https://img.shields.io/badge/ORCID-52525B?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>

@@ -296,4 +296,4 @@ A civic participation system using **Hirakata City's official LINE** and **gener
 </p>
 
 <!-- ============================== FOOTER ============================== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:91EAE4,50:86A8E7,100:7F7FD5&height=120&section=footer" width="100%" alt="footer" />
+<img src="https://raw.githubusercontent.com/Richiesss/Richiesss/main/assets/footer.svg" width="100%" alt="footer" />
